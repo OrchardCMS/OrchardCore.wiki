@@ -1,5 +1,9 @@
+Current status is [RC2](#rc-2-current-status).
+
+The following sections describe each phase the software went through and what was released during that phase.
 
 ## Pre-Alpha
+__September 2015__
 
 The software is still under active development and not feature complete or ready for consumption by anyone other than software developers. There may be milestones during the pre-alpha which deliver specific sets of functionality, and nightly builds for other developers or users who are comfortable living on the absolute bleeding edge.
 
