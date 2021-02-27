@@ -131,7 +131,7 @@ The software is almost ready for final release. No feature development or enhanc
 - SQL fields indexing
 - Full Text aspect
 
-## RC 2
+## RC 2 (Current Status)
 __June 2020__
 
 The software is almost ready for final release. No feature development or enhancement of the software is undertaken; tightly scoped bug fixes are the only code you're allowed to write in this phase, and even then only for the most heinous and debilitating of bugs. 
@@ -150,6 +150,8 @@ The software is almost ready for final release. No feature development or enhanc
 
 ## 1.0
 __September 2020__
+
+Status: https://github.com/OrchardCMS/OrchardCore/issues?q=is%3Aopen+is%3Aissue+milestone%3A1.0
 
 ## Future releases
 - Localization-neutral fields
