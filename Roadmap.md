@@ -1,4 +1,4 @@
-Current status is [1.0](#1-0-current-status).
+Current status is [1.0](#10-current-status).
 
 The following sections describe each phase the software went through and what was released during that phase.
 
