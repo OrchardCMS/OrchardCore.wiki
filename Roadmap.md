@@ -1,4 +1,4 @@
-Current status is [RC2](#rc-2-current-status).
+Current status is [1.0](#1-0-current-status).
 
 The following sections describe each phase the software went through and what was released during that phase.
 
@@ -135,7 +135,7 @@ The software is almost ready for final release. No feature development or enhanc
 - SQL fields indexing
 - Full Text aspect
 
-## RC 2 (Current Status)
+## RC 2
 __June 2020__
 
 The software is almost ready for final release. No feature development or enhancement of the software is undertaken; tightly scoped bug fixes are the only code you're allowed to write in this phase, and even then only for the most heinous and debilitating of bugs. 
@@ -152,21 +152,24 @@ The software is almost ready for final release. No feature development or enhanc
 - Publish later part
 - Export to Json
 
-## 1.0
-__September 2020__
+## 1.0 (Current Status)
+__July 2021__
+
+The software is finished -- and by finished, we mean there are no show-stopping, little-children-killing bugs in it. That we know of. There are probably numerous lower-priority bugs triaged into the next point release or service pack, as well.
 
 Status: https://github.com/OrchardCMS/OrchardCore/issues?q=is%3Aopen+is%3Aissue+milestone%3A1.0
+
+- SEO
+- Audit trail
 
 ## Future releases
 - Localization-neutral fields
 - Dynamic strings localization
-- SEO
 - Distributed hosting
 - Jobs queue
 - Output caching
 - Entities API
 - GraphQL mutations
-- Audit trail
 
 ## Tracking
 - Documentation
