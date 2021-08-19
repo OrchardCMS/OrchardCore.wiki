@@ -164,12 +164,23 @@ Status: https://github.com/OrchardCMS/OrchardCore/issues?q=is%3Aopen+is%3Aissue+
 
 ## Future releases
 - Localization-neutral fields
-- Dynamic strings localization
+- Dynamic strings localization (https://github.com/OrchardCMS/OrchardCore/pull/4466)
 - Distributed hosting
 - Jobs queue
 - Output caching
 - Entities API
 - GraphQL mutations
+- Elastic search support (https://github.com/OrchardCMS/OrchardCore/pull/9108)
+- Content type definition improvements
+  - Strongly typed content types
+  - New UI (more SPAish)
+- Security headers configuration feature
+- Accessibility (admin)
+- Delete tenants
+- Improved import/export for backups
+- Secrets management
+- Routable content items
+- Split Framework and CMS
 
 ## Tracking
 - Documentation
